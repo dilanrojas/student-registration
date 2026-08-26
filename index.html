@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+  <title>Listado de estudiantes</title>
+</head>
+
+<body>
+  <div class="container">
+
+    <header class="page-header">
+      <div>
+        <h1>Lista de estudiantes</h1>
+        <p>Registro y consulta de estudiantes almacenados en el navegador.</p>
+      </div>
+      <a class="button button-secondary" href="student-form.html">Registrar estudiante</a>
+    </header>
+
+    <main class="card">
+
+      <div class="toolbar">
+        <input type="search" id="search" class="search-input"
+          placeholder="Buscar por nombre" aria-label="Buscar por nombre" />
+        <p id="student-counter" class="counter" role="status" aria-live="polite">Total de estudiantes: 0</p>
+      </div>
+
+      <div class="table-wrapper">
+        <table class="data-table">
+          <caption class="sr-only">Listado de estudiantes registrados</caption>
+          <thead>
+            <tr>
+              <th scope="col">Identificación</th>
+              <th scope="col">Nombre</th>
+              <th scope="col">Correo electrónico</th>
+              <th scope="col">Carrera</th>
+              <th scope="col">Edad</th>
+              <th scope="col">Acciones</th>
+            </tr>
+          </thead>
+          <tbody id="student-list"></tbody>
+        </table>
+      </div>
+
+    </main>
+
+  </div>
+</body>
+
+</html>
