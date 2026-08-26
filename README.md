@@ -4,4 +4,4 @@ A small web application to register and consult students using only HTML, CSS an
 JavaScript with `localStorage`.
 
 ## Preview
-<img src="./preview/image.png" alt="Image of a Java project with a source folder" />
+<img src="./preview/image.png" alt="Image of a Web dev project with a source folder" />
